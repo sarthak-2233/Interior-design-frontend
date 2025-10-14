@@ -1,0 +1,19 @@
+import { defineConfig } from 'tailwindcss'
+
+export default defineConfig({
+  content: [
+    './index.html',
+    './src/**/*.{js,ts,jsx,tsx}', // adjust to your folder structure
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: '#2563eb',
+        secondary: '#9333ea',
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+})
